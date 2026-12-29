@@ -79,6 +79,7 @@ android {
 repositories {
   mavenCentral()
   google()
+  maven { url 'https://maven.yandex.net' }
 }
 
 
